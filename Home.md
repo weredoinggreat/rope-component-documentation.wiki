@@ -43,3 +43,9 @@ The start and end points of the rope can also be attached to other actors, movin
 
 # Cutting the Rope
 The Rope Component has a 'Cut' function exposed in both C++ and Blueprint. This can be called together with the 'Hit Item' from dynamic collision results (for example from an On Component Hit node), in order to cut the rope at that point. The rope can be cut into a very large amount of pieces, however it might make sense to restrict this from the code side to limit the number of drawn rope pieces.
+
+# Known Issues
+
+* It is not possible to set the material directly in the inspector.
+
+A pull request has been submitted to Epic [here](https://github.com/EpicGames/UnrealEngine/pull/5181), and is necessary for us to fix the issue. As a workaround, use the SetMaterial node in your Blueprint's construction script.
